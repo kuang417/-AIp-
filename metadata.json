@@ -1,0 +1,6 @@
+{
+  "name": "幼儿园AI视觉安全管理系统",
+  "description": "基于AI视觉与声学分析的智能幼儿园安全管理平台，实时监测幼儿跌倒、危险区入侵、异常行为、教师离岗及不当行为，实现事前秒级预警、事中快速干预、事后智能溯源。",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
